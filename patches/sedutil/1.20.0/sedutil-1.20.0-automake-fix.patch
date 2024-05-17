@@ -1,0 +1,12 @@
+diff --git a/Makefile.am b/Makefile.am
+index 6656d59..d3f461e 100644
+--- a/Makefile.am
++++ b/Makefile.am
+@@ -45,7 +45,6 @@ EXTRA_DIST = linux/GitVersion.sh linux/PSIDRevert_LINUX.txt linux/TestSuite.sh R
+ man_MANS = docs/sedutil-cli.8
+ linux/Version.h:
+ 	$(srcdir)/linux/GitVersion.sh > linux/Version.h
+-.INTERMEDIATE: linux/Version.h
+ maintainer-clean-local:
+ 	rm config.status configure config.log
+ 	rm Makefile
